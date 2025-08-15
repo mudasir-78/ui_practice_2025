@@ -1,0 +1,150 @@
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    gap: 20px;
+    background-color: cadetblue;
+    padding: 10px;
+    list-style-type: none;
+    height: 50px;
+    align-items: center;
+}
+
+.navbar li {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    font-family: cursive;
+    font-weight: bold;
+    color: white;
+}
+
+/* Layout Wrapper */
+.page-layout {
+    display: flex;
+    height: calc(100vh - 100px); /* Subtract navbar (50px) and footer (50px) */
+    background-color: #f5f5f5;
+}
+
+/* Left Sidebar */
+.sidebar {
+    width: 220px;
+    height: 100%; /* Take full height of .page-layout */
+    background-color: orangered;
+    border-right: 2px solid black;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Right Sidebar */
+.rightsidebar {
+    width: 220px;
+    height: 100%; /* Take full height of .page-layout */
+    background-color: orangered;
+    border-left: 2px solid black;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Main Content Grid */
+.container {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 15px;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+/* Individual Card */
+.item1 {
+    border: 1px solid black;
+    border-radius: 6px;
+    background-color: deeppink;
+    padding-bottom: 20px;
+    height: 250px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.item1 img {
+    width: 100%;
+    height: 100px;
+    border-radius: 6px 6px 0 0;
+    object-fit: cover;
+}
+
+.card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.card h1 {
+    font-size: 18px;
+    margin: 10px 0;
+}
+a:hover{
+    text-decoration-line: underline;
+    text-decoration-color:greenyellow;
+    text-decoration-thickness: 2px;
+}
+
+.card p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* Button */
+.btn {
+    padding: 5px;
+    width: 120px;
+    border-radius: 20px;
+    background-color: rgb(31, 27, 28);
+    border: none;
+    cursor: pointer;
+    align-self: center;
+}
+
+.btn:hover {
+    background-color: greenyellow;
+}
+
+/* Footer */
+.footer {
+    height: 50px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: green;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    list-style-type: none;
+    gap: 20px;
+}
+p{
+    color: white;
+}

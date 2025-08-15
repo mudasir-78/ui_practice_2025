@@ -1,0 +1,100 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: cadetblue;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* Heading */
+h1, h2 {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    margin-bottom: 20px;
+}
+
+h2 {
+    background-color: rgb(39, 243, 124);
+    padding: 10px;
+}
+
+/* Form Container */
+.formid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Form Styling */
+form {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+    border: 2px solid yellow;
+    border-radius: 10px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    position: relative;
+    left: 34%;
+}
+
+/* Input Fields */
+input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    outline: none;
+}
+
+/* Individual Inputs */
+#email {
+    border: 1.5px solid orangered;
+}
+
+#form2, #form3, #form4 {
+    border: 1.5px solid yellow;
+}
+
+/* Button */
+button {
+    background-color: greenyellow;
+    padding: 10px;
+    border: 2px solid rgb(49, 188, 248);
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: lightgreen;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 500px) {
+    body {
+        padding: 10px;
+    }
+
+    form {
+        padding: 15px;
+    }
+
+    input {
+        font-size: 14px;
+    }
+
+    button {
+        padding: 8px;
+    }
+}
